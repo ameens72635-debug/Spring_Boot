@@ -1,11 +1,8 @@
 
  package com.example.demo.Service;
-
 import org.springframework.stereotype.Service;
-
 import com.example.demo.DAO.StudentDAO;
 import com.example.demo.model.StudentEntity;
-
 @Service 
 public class StudentService {
  private final StudentDAO dao;
